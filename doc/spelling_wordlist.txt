@@ -11,3 +11,5 @@ stdout
 stderr
 subcounter
 subcounters
+Cygwin
+py

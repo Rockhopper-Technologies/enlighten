@@ -8,6 +8,7 @@ __pycache__
 # Editors
 .spyproject
 .vscode
+.idea
 
 # Tox
 .tox
